@@ -38,9 +38,9 @@ tile_set = SubResource("TileSet_fwgh4")
 [node name="Emitter" parent="Level" unique_id=1037045576 instance=ExtResource("4_lquwl")]
 position = Vector2(873.00006, 234.00002)
 rotation = 1.5795617
-fire_rate = 2.0
 bullets = 6
 spin_speed = 30.0
+lifetime = 2.0
 
 [node name="player" parent="." unique_id=1793956611 instance=ExtResource("2_h2yge")]
 position = Vector2(236, 155)

@@ -3,7 +3,7 @@ extends Area2D
 
 signal expired(bullet: Bullet)
 
-const MAX_LIFETIME := 8.0
+const DEFAULT_LIFETIME := 8.0
 
 var velocity := Vector2.ZERO
 var lifetime := 0.0
@@ -17,11 +17,11 @@ func _ready() -> void:
 	_set_active(false)
 
 
-func activate(pos: Vector2, dir: Vector2, speed: float) -> void:
+func activate(pos: Vector2, dir: Vector2, speed: float, life := DEFAULT_LIFETIME) -> void:
 	global_position = pos
 	#rotation = dir.angle()
 	velocity = dir * speed
-	lifetime = MAX_LIFETIME
+	lifetime = life
 	_set_active(true)
 	#print("activated at ", pos, " bounds: ", bounds, " inside: ", bounds.has_point(pos))
 

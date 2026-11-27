@@ -4,6 +4,7 @@ extends Node2D
 @export var bullets := 1
 @export var speed := 50.0
 @export var spin_speed := 60.0
+@export var lifetime := 8.0
 
 @export_range(-180.0, 180.0) var aim_degrees := 0.0 #center of theb bullet cone
 @export_range(0.0, 360.0) var spread_degrees := 360.0 #total width of the cone
@@ -39,4 +40,4 @@ func fire() -> void:
 				var t := float(i) / (bullets - 1)
 				angle = aim + lerpf(-spread / 2.0, spread / 2.0, t) + randf_range(-spread / 2.0, spread / 2.0) * bloom
 
-		bullet_pool.spawn(global_position, Vector2.from_angle(angle), speed)
+		bullet_pool.spawn(global_position, Vector2.from_angle(angle), speed, lifetime)
