@@ -21,7 +21,7 @@ var jump_mult = 1.0
 var a = 1.0
 
 @onready var Sprite = $Sprite2D
-@onready var BulletCollider = $BulletCollider
+@onready var BulletCollider = $PlatformCollider/BulletCollider/CollisionShape2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

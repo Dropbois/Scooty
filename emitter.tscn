@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://c1a0f4l8odc32"]
+
+[ext_resource type="Script" uid="uid://dbwv27nh7fw6c" path="res://emitter.gd" id="1_q2f0b"]
+
+[node name="Emitter" type="Node2D" unique_id=1589459258]
+script = ExtResource("1_q2f0b")
+
+[node name="Line2D" type="Line2D" parent="." unique_id=1683607010]
+visible = false
+points = PackedVector2Array(0, 0, 41, 0)
+width = 1.0

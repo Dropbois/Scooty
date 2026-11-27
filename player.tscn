@@ -21,13 +21,16 @@ texture = ExtResource("2_onrkg")
 position = Vector2(0, 0.5)
 shape = SubResource("RectangleShape2D_fwgh4")
 
-[node name="BulletCollider" type="CollisionShape2D" parent="." unique_id=109727497]
-position = Vector2(0, 2)
+[node name="BulletCollider" type="Area2D" parent="PlatformCollider" unique_id=1334699645]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlatformCollider/BulletCollider" unique_id=109727497]
+position = Vector2(0, 1.5)
 shape = SubResource("CircleShape2D_fwgh4")
 metadata/_edit_group_ = true
 
-[node name="ball" type="Sprite2D" parent="BulletCollider" unique_id=238938555]
+[node name="ball" type="Sprite2D" parent="PlatformCollider/BulletCollider" unique_id=238938555]
 texture_filter = 1
+position = Vector2(0, 1.5)
 scale = Vector2(0.49999997, 0.5)
 texture = ExtResource("3_i3pqv")
 
