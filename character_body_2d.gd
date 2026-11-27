@@ -93,3 +93,8 @@ func _physics_process(delta: float) -> void:
 		Sprite.scale.x = -1.0
 
 	move_and_slide()
+
+
+func _on_bullet_collider_area_entered(area: Area2D) -> void:
+	print("fart")
+	get_tree().reload_current_scene.call_deferred()
