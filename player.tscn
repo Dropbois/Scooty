@@ -37,5 +37,7 @@ scale = Vector2(0.49999997, 0.5)
 texture = ExtResource("3_i3pqv")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=954513542]
+limit_left = 0
+limit_bottom = 0
 
 [connection signal="area_entered" from="PlatformCollider/BulletCollider" to="." method="_on_bullet_collider_area_entered"]

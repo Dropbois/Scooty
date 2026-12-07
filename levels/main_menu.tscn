@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://bjhlsrjuyhpra"]
+
+[ext_resource type="Script" uid="uid://cav8sssy1y7ai" path="res://play_button.gd" id="1_6ymyu"]
+[ext_resource type="Script" uid="uid://dqwhd3jkn6ho2" path="res://quit_button.gd" id="2_7rktv"]
+[ext_resource type="Texture2D" uid="uid://byld70d4j6ghu" path="res://scooty.png" id="3_3ye4h"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_fwgh4"]
+font_size = 19
+
+[node name="main_menu" type="Node2D" unique_id=112484820]
+
+[node name="Control" type="Control" parent="." unique_id=1052478178]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 480.0
+
+[node name="play_button" type="Button" parent="Control" unique_id=591982885]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -53.0
+offset_top = -10.5
+offset_right = 53.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Play"
+script = ExtResource("1_6ymyu")
+
+[node name="quit_button" type="Button" parent="Control" unique_id=1895435007]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -53.0
+offset_top = 30.5
+offset_right = 53.0
+offset_bottom = 61.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Quit"
+script = ExtResource("2_7rktv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1143635370]
+position = Vector2(539, 337.00003)
+scale = Vector2(16.687502, 10.25)
+texture = ExtResource("3_3ye4h")
+
+[node name="Label" type="Label" parent="." unique_id=1695946783]
+offset_left = -19.0
+offset_top = 30.0
+offset_right = 657.0
+offset_bottom = 113.0
+text = "STOMPER 'SCOOTY' O'CONNER: THE PLATFORMING ADVENTURE GAME"
+label_settings = SubResource("LabelSettings_fwgh4")
+horizontal_alignment = 1
+
+[connection signal="pressed" from="Control/play_button" to="Control/play_button" method="_on_pressed"]
+[connection signal="pressed" from="Control/quit_button" to="Control/quit_button" method="_on_pressed"]
